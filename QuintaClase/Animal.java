@@ -14,9 +14,11 @@ public abstract class Animal {
     }
 }
 
-class Pajaro extends Animal {
+class Ave extends Animal {
+    String locacion;
+    boolean vuela;
     
-    public Pajaro(String nombre){
+    public Ave(String nombre){
         super(nombre);
     }
 
